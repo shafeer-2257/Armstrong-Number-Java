@@ -18,3 +18,4 @@ public class Armstrong {
             System.out.println(number + " is not an Armstrong number");
     }
 }
+// Program to check Armstrong Number
